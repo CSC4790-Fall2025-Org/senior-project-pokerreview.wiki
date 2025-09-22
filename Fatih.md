@@ -3,9 +3,13 @@
 
 For the frontend, I focused on creating a UI using React with TypeScript as the core framework. I implemented an authentication system with reusable components, including custom Button, Input, and Modal components, and then I styled them all with Tailwind CSS. I created a home page with a hero section and integrated authentication modals that allow users to switch between login and registration. The plan is to have this as the first page the user sees. For new users, they can get some information about the website, and then they can sign in. (Might have a monthly subscription, and we can list different pricing plans, but not sure if we’ll go down that line.) Main issues I ran into were setting up the right TypeScript configurations. Also, getting Tailwind to work was really annoying. Currently, the authentication is mocked with simulated API calls, but the entire structure is designed to easily integrate with the actual backend API that George is working on. I think, for the most part, the front end is ready to connect to real endpoints. Once the database schema and server routes are finalized, we should start working on game logic
 
+jdob: ✅ 
+
 # 09/19
 
 For this week, I started by installing PostgreSQL and implementing the database setup that George created. Right now, we all have our own databases, and we’re running everything locally, but Mark is researching how we can deploy all of this to the cloud so we have one database that every user can interact with. After I had the database set up and working, I decided to work on the dashboard that the user will be greeted with once they log in and are authorized. George is working on implementing the authentication side of things, so currently, it doesn’t detect who the user is; it just says testuser. I created a working version of what the dashboard will look like with the tables and all of the information listed for each table, like the stakes, number of players, and other information about the table. We decided that there will always be active tables, but I added a “create new table” button too, which I will work on implementing next week. I plan to keep working on the dashboard once we have a working table view and implement the game logic. Additionally, I got a profile page set up as well. On the dashboard, the user can click on the top right section to be taken to their profile or to sign out. In the profile page, the user can change their information and see information on how they have been performing. We plan to use all of this info to send prompts to the AI poker coach to get a detailed review and look for areas to improve. Currently, user performance information is not being stored in the database, but that’s something we plan to work on.
+
+jdob: ✅ 
 
 # 09/26
 
