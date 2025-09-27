@@ -9,7 +9,7 @@ For this week, I downloaded PostgreSQL and setup the database using the structur
 jdob: ✅ 
 
 # 09/26
-
+This week, I spent a lot of time researching on how to deploy a full-stack web app, and I finally tried deploying our app with Railway, but I ran into a couple issues throughout the process. I started by creating a new service and connecting our repository for Railway to handle the building process, and I got the frontend working, but I couldn't get the frontend and backend to work at the same time. I also created a separate PostgreSQL database in Railway and uploaded my existing tables from my local database to match the structure. I tried updating the backend code to match the variables given on Railway for the database, but I kept on getting errors. I also helped debug the game logic this week and we were able to get a little further in a game, but there were still a lot of issues that need to be resolved. Next week, I'm going to keep working on deploying the app on Railway and make sure it is up and running.
 # 10/03
 
 # 10/10
