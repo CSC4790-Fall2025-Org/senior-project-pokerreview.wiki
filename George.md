@@ -11,6 +11,9 @@ jdob: ✅
 # 09/26
 I worked on implementing the card visuals and dealing animations inside of the poker game. We now display images for the user's cards and for the community cards. The dealing animation shows an invisible deck in the center that deals one card at a time in the order of the player's positions, until all players have two. Users only see their own two cards, and see two face down cards for their opponents. I also started experimenting with our basic game logic, taking notes of the bugs and things that need to be Fixed. Players can currently raise, check, fold, or go all in. The standard way would be for players to be able to bet, check, or fold. Only raising is possible when facing a bet, and all in is not necessary as that can be handled through a bet. Right now, when a player gets stacked (loses all their chips), there is no ability to rebuy more chips at the current seat. When this happens heads up (two players), the game freezes. The leave seat is not currently being handled and when someone rejoins the table, it is as if they never left. Players should also be able to choose their specific seat at the table, and currently, this is being handled through a "join seat" button and the game randomly chooses. I'm sure we'll run into 700 more issues, but these were the initial things I picked up on.
 
+jdob: ✅ 
+The issues you mentioned that you ran into are great interview fodder. Don't be afraid to talk about the problems you ran into; it shows you put in the time to actually know what's going on.
+
 # 10/03
 
 # 10/10
