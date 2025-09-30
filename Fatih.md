@@ -14,6 +14,8 @@ jdob: ✅
 # 09/26
 This week, I focused on implementing the table view and the game logic. After I finished the dashboard last week, I moved on to creating the actual poker interface where users can join and play games. The table view includes a visual presentation of the poker table with player positions and betting controls. I implemented the basic game mechanics, betting rounds, hand evaluation, and pot management, but there are still a lot of bugs, and the game isn't fully playable yet. We can still play simple games, but a lot of the time, it gets into a weird loop where it can't detect whose turn it is. Spent hours debugging this issue, and I got it working to an extent, but certain actions still cause it to get stuck in the loop. Determining the winner was also tricky, especially handling edge cases. Currently, the game works. Once the second player joins a table, the game starts, and you can see the cards that you are dealt. After I finished implementing the basics of the game logic, George started working on getting animations going and adding some card images. For next steps, we want to deploy it and fix the game logic. Then we will have a proper logging strategy to log every player's moves, so we can prompt that and send it to GPT for analysis
 
+jdob: ✅ 
+
 # 10/03
 
 # 10/10
