@@ -19,6 +19,8 @@ jdob: ✅
 # 10/03
 This week, I worked on fixing some game logic bugs that I had left unfixed from last week, and I also expanded the database schema to properly track game information. After George reworked the pre-flop betting logic and removed the all-in button, I had to update several parts of the game flow to accommodate these changes. The main issue was that the action validation system wasn't properly distinguishing between scenarios where a player faced aggression vs no aggression, which was causing the turn detection loop we've been dealing with for weeks. Also, I created new database tables to log all game actions and hand histories. Before this week, we were only storing basic user information, but now we have proper tables for games, hands, actions, and participants. Still not at the level of information we need to be able to make prompts to an AI model, but we're making progress to get there. I also added foreign key relationships between these tables to maintain data integrity and make queries more efficient. There are still some edge cases to go over, especially around the river and determining winners when multiple players are all-in, but the game is much more stable now, and we're getting closer to having something we can actually deploy and test with real users.
 
+jdob: ✅ 
+
 # 10/10
 
 # 10/17
