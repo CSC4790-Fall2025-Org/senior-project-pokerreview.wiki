@@ -17,6 +17,8 @@ The issues you mentioned that you ran into are great interview fodder. Don't be 
 # 10/03
 Worked on poker game logic, specifically pre flop logic. Switched the buttons which affects the backend logic, so more work needed there. Removed the all-in button as that will be handled through betting or raising. When facing no aggression, changed to only fold, check, or bet. (Unless in the one scenario where it is a limped pot to the big blind, in the case fold, check, or raise - this works now). When facing action, changed to fold, call, raise. Issue is that now this triggered 7,000 bugs elsewhere, but this was necessary to move forward, so that is where my continued focus will be. Folding now acts the same as checking, and betting doesn't work as it did before. This was expected as betting was being handled through single raises, and there was reliance on the all in button.
 
+jdob: ✅ "Issue is that now this triggered 7,000 bugs elsewhere, but this was necessary to move forward" -- welcome to the industry :)
+
 # 10/10
 
 # 10/17
