@@ -16,6 +16,8 @@ jdob: ✅
 # 10/03
 This week, I kept on having issues with Railway, so I decided to look for different ways to deploy the app. I made a copy of our repo on my GitHub so that I could test deploying it and make changes without messing up our main repo. I did a lot of research on AWS, and I finally got the app deployed with our code. I made an environment on Elastic Beanstalk and a PostgreSQL database on AWS and linked them with each other. I also needed to update the server.js and database.js code to get the backend to work on AWS. Now, the app is functional for the most part, but there's still a couple issues. The frontend is working and a user can sign in and create an account, but the tables aren't loading in the dashboard, which I assume means there's something wrong with the table I made for the poker tables in the database. Next week, I'm going to focus on getting the poker tables to appear and make sure games are working.
 
+jdob: ✅ 
+
 # 10/10
 
 # 10/17
