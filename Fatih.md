@@ -22,7 +22,7 @@ This week, I worked on fixing some game logic bugs that I had left unfixed from 
 jdob: ✅ 
 
 # 10/10
-For this week, we're starting to wrap up the game logic issues. At least for now, I want to start focusing on the logging aspect of it and leave the game logic to George. So I was working on finalizing some of the table data that we have and started saving actual values in the database so that we can start logging the game information to send to GPT. I also got a new file to get information from the database and log the game information to send to GPT. I also worked together with Mark to get the tables aligned on AWS because Mark is currently working on getting everything deployed. I also did some research into prompt engineering so that we get the best output after sending over the log to GPT.  My next goal is to refine the structure of the logs to make them more readable and complete to send to GPT.
+For this week, I'm starting to turn my attention more toward logging the game events. At least for now, I want to start focusing on the logging aspect of it and leave the game logic to George. So I was working on finalizing some of the table data that we have and started saving actual values in the database so that we can start logging the game information to send to GPT. I also got a new file to get information from the database and log the game information to send to GPT. I also worked together with Mark to get the tables aligned on AWS because Mark is currently working on getting everything deployed. I also did some research into prompt engineering so that we get the best output after sending over the log to GPT.  My next goal is to refine the structure of the logs to make them more readable and complete to send to GPT.
 
 # 10/17
 
