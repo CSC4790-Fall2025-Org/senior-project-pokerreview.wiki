@@ -22,6 +22,8 @@ jdob: ✅ "Issue is that now this triggered 7,000 bugs elsewhere, but this was n
 # 10/10
 Still on game logic, still ways to go. Fixed the issue with folding, and now that works where it removes the player from the hand when they fold. When heads up between two player, it ends the specific hand, and with some delay, proceeds to the next hand with the correct updated player $ amounts. That is what we wanted. Betting is giving issues (although raising works fine pre-flop), and there was a problem with the player ID being stored inconsistently either as string or number. I fixed that so they are being stored consistently as strings, and added some logging to help with the debugging.   
 
+jdob: ✅ 
+
 # 10/17
 
 _Fall Break, no status needed_
