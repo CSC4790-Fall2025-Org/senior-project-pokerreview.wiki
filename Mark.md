@@ -21,6 +21,8 @@ jdob: ✅
 # 10/10
 This week, I continued with trying to fix the issues I had with AWS from last week. I worked with Fatih to fix the tables in our PostgreSQL database on AWS, and I added in the data for each poker table to make sure it matched the database we had locally. The database should be fine now, but there's still some issues. The sign-in and user profile pages are working and are able to communicate with the database, but it's still showing errors for the different games. After break, I'll keep working to figure out what's causing the issues to make sure it's running smoothly.
 
+jdob: ✅ 
+
 # 10/17
 
 _Fall Break, no status needed_
