@@ -28,6 +28,7 @@ jdob: ✅
 _Fall Break, no status needed_
 
 # 10/24
+This week, I finally got our app deployed on AWS. I was having lots of issues with Elastic Beanstalk, so I abandoned that completely and I switched to using an EC2 instance and building the app on a Ubuntu virtual machine. I connected it with our AWS database, so now a user can log in or sign up and the tables are being displayed correctly. Overall, the app is running on AWS without issues now. Now that it's deployed, we can focus on updating the database to be able to store specific hands for each user and track their gameplay. As we make changes to our app, we'll be able to rebuild and redeploy it on AWS to make sure that everything is up to date.
 
 # 10/31
 
