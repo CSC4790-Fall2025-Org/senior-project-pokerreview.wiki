@@ -34,6 +34,7 @@ Worked on game logic again. Was able to fix the betting logic through the valida
 jdob: ✅ 
 
 # 10/31
+Said it before, but the re-raising logic actually works now. There was an issue with min clicking - I should be able to bet 10, get raised 20 (10 on the 10), then to 30 (10 on the 20), etc. All raising logic works now. There was also a bug where if one player covered another, when going all in, they wouldn't let the player with less chips call stating they didn't have enough money. Fixed this logic so it converts to an all in and returns the amount back to player. If I have 1500 and opponent has 500, if I bet 1500, he can call his 500, and the remaining 1000 gets sent back to me. I also make the betting/raising screen better as users have buttons now if they want to be min, 1/2 pot, 3/4 pot, or go all in. I also made it so if someone bets 999999 or something like that, it defaults to their chip stack or the max possible bet. Lot of bugginess when having several users join and leave the table, mid hand, and stuff like that.
 
 # 11/07
 
