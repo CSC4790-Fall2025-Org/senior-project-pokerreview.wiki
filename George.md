@@ -31,6 +31,8 @@ _Fall Break, no status needed_
 # 10/24
 Worked on game logic again. Was able to fix the betting logic through the validation which was previously ignoring that. Re-raising also works (raising a raise) but the math behind it was not set up to the default correctly. We want the default raise amount to be the smallest legal raise, which is at least equal to the size of the previous raise or bet, so I am implementing that logic as well. Checking, betting, raising, folding, re-raising all seem to be working at the moment, so we should have a functional game, even if it doesn't look super visually appealing. Going to keep trying to break it, but if it works, we can start to focus on storing the hands themselves in the database.
 
+jdob: ✅ 
+
 # 10/31
 
 # 11/07
