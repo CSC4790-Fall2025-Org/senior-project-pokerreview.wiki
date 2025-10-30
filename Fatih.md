@@ -33,6 +33,8 @@ _Fall Break, no status needed_
 # 10/24
 This week, I focused on building out the game logging system that I started working on before the break. I now have a logging service that tracks every action in a poker hand with timestamps. Things like when a hand starts, who posts blinds, every bet/call/raise/fold, when cards are dealt, etc. The log format matches what we were seeing on professional poker sites, which is exactly what we need for sending to GPT for analysis. I started working on the frontend to show the players the log during the game, but I'm still working on bugs with that. Currently struggling with balancing capturing enough detail for GPT without making the data too cluttered. Also, I think the amount of tokens we send with each prompt is really important, so I'm trying to structure it in a way to send us as much data while keeping the prompt as short as possible. I also had to make sure the logging doesn't slow down the game and that it captures actions at exactly the right moments. The next step is connecting this to the GPT API so we can actually start generating AI analysis of hands.
 
+jdob: ✅ 
+
 # 10/31
 
 # 11/07
