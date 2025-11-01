@@ -34,6 +34,7 @@ jdob: ✅
 This is cool, happy to see you guys getting experience with a public cloud.
 
 # 10/31
+This week, I got a free subdomain for our app to use, so our project is now reachable on the internet over HTTPS. I also added the ability for a user to leave a table and rejoin. Since our app is deployed now, this has made it a lot easier and faster for us to test games with multiple players. We all were able to go to the URL on our own laptops, make accounts, and start testing games together. Right now, there's a lot of bugs when more than 2 people are playing, especially when we tried leaving and rejoining in the middle of a game. For example, there was an issue where the third player was dealt cards, but wasn't able to see them on their screen. Next week, we can work on fixing these issues and getting games with multiple players to run more smoothly.
 
 # 11/07
 
