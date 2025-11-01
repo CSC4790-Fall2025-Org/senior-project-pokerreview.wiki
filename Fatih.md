@@ -36,7 +36,8 @@ This week, I focused on building out the game logging system that I started work
 jdob: ✅ 
 
 # 10/31
-
+This week, I unfortunately had to work on the frontend again with implementing a visual aspect to the logging feature I have been working on for the last few weeks. But we now have a gorgeous modal on the frontend that shows exactly what happened after every hand that is played and who did what in detail. I also added an API route that fetches this data. I was stuck on a bug that was failing to detect the end of a hand, and I would have the data printing to the terminal, but struggled to save the data after the hand ended. But now the API works fine and returns a JSON format that we will now start sending to GPT, and we also have the data showing on the front end to the users in an appealing format as well. At this point, I think I can say we're done with logging, and next week I will finish the database side of logging and make our first calls to GPT.
+ 
 # 11/07
 
 # 11/14
