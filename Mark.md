@@ -36,8 +36,12 @@ This is cool, happy to see you guys getting experience with a public cloud.
 # 10/31
 This week, I got a free subdomain for our app to use, so our project is now reachable on the internet over HTTPS. I also added the ability for a user to leave a table and rejoin. Since our app is deployed now, this has made it a lot easier and faster for us to test games with multiple players. We all were able to go to the URL on our own laptops, make accounts, and start testing games together. Right now, there's a lot of bugs when more than 2 people are playing, especially when we tried leaving and rejoining in the middle of a game. For example, there was an issue where the third player was dealt cards, but wasn't able to see them on their screen. Next week, we can work on fixing these issues and getting games with multiple players to run more smoothly.
 
+jdob: ✅ 
+
 # 11/07
 This week, I worked with Fatih to update our database on AWS. Fatih added a lot of new functionality that required a couple updates to the database, so I added the necessary tables from the command line, and now user statistics are updating normally and a user can visit their profile page to view past played hands. This includes what moves were made, how much each player won, and other info. I uploaded all of the updated code to AWS, so the latest version of our app is deployed now. Next week, I'm going to keep looking into how to get multiplayer games working and try to fix the remaining bugs that we still have with that.
+
+jdob: ✅ 
 
 # 11/14
 
