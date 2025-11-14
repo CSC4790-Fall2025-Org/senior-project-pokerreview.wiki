@@ -44,6 +44,7 @@ Game logic should be good to go all around except for one specific bug dealing w
 jdob: ✅ 
 
 # 11/14
+Get the UI to look better, make sure cards don't overlap. If you go to bet with multiple players, the cards appear on top of the betting screen, need to fix that so they appear in the background. Covering issue was semi-fixed where a player with more than you goes all in, but if they call, they take the entire pot which is incorrect. If I have 500 and you have 200, if you go all in for 500 it allows me to call my 200, but if the guy with 200 wins, he gets 700 instead of 400. So I fixed half of this last time, need to get it working entirely.
 
 # 11/21
 
