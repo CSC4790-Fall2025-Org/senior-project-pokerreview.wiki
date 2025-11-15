@@ -44,6 +44,7 @@ This week, I worked with Fatih to update our database on AWS. Fatih added a lot 
 jdob: ✅ 
 
 # 11/14
+This week, I fixed some of the game logic with checking and calling. Right now, there are a few instances where a player needs to press the "check" button twice in a row to give the turn to the next player. I also ran into a couple instances where a user calls, and then has to press check again in the same turn. I fixed an instance where it was forcing the big blind to press check twice in a row in a game with two players, and so far I haven't run into this issue with more 3 or more players. Next week, I'm going to keep on testing games to find other instances where a player needs to make two moves in a row, and fix the logic from there.
 
 # 11/21
 
