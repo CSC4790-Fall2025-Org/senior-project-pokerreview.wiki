@@ -48,6 +48,8 @@ jdob: ✅
 # 11/14
 This week, I got the multiple-player issue fixed. I prioritized this because we wanted to demo with real players in class during the sprint review. Our game would allow multiple players to join, but they would not be allowed to join the next hand. After fixing that game logic issue, I realized how having multiple players was causing some players to overfill the table, so I had to change the table dimensions. After fixing that, I changed the layout for the action buttons as well because the user would have to scroll down to see them. Then I made changes to the profile page, mainly with the layout of the stats that are displayed. For next week, I want to get back to working on connecting GPT.
 
+jdob: ✅ 
+
 # 11/21
 
 # 11/28
