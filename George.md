@@ -49,6 +49,8 @@ Get the UI to look better, make sure cards don't overlap. If you go to bet with 
 jdob: ✅ 
 
 # 11/21
+Fixing showdown issue where there is no longer a double check forced on players, and after river actions the hand goes straight to showdown and hand reveal. Now announces the correct winning hand and the 5 card hand made if it makes it to showdown (no 5 card hand shown if won off a fold). Fixed calculations with 1/2 and 3/4 and fixed min bet bug where user has less chips than BB. Adding feature to rebuy at the table if you lose your stack, want to add feature to toggle between $/BB.
+
 
 # 11/28
 
