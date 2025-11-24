@@ -52,6 +52,8 @@ jdob: ✅
 
 # 11/21
 
+This week, I finally got the AI feature working. I started with the front end and created a nice chat ui. The main issue that I got stuck on was that I couldn't call the OpenAI API directly from the frontend because of security reasons, so I had to create a backend route to handle the API calls instead. It works great now. We can have a full conversation about each specific hand. It is a bit slow, which I'm investigating, and also I think we need to capture more data during the game because the model keeps saying "with this limited data," so that's what I plan on looking into next week
+
 # 11/28
 
 _Thanksgiving Break no status needed_
