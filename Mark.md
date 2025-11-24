@@ -51,6 +51,8 @@ jdob: ✅
 # 11/21
 I made a couple updates to the table UI, but I ran into a couple issues, especially with trying to move the cards around the user avatar. I fixed an issue where when a player joined in the middle of the game, they were still being dealt cards, despite not being an active player. Now, the cards are being dealt correctly and it follows the logic of waiting to play a hand at a poker table. The cards are still overflowing off the table a bit, especially for the user at the bottom of the table. Next week, I'm going to keep trying to get the cards to stay on the table for each player and get rid of the overflow, and possibly make the layout cleaner for mobile.
 
+jdob: ✅ 
+
 # 11/28
 
 _Thanksgiving Break no status needed_
