@@ -61,3 +61,5 @@ jdob: ✅
 _Thanksgiving Break no status needed_
 
 # 12/05
+
+In the past, our frontend was making calls to the backend every 10 seconds to check for updates on other players' moves and updates. This was very slow, and our deployed server was constantly under load. So I restructured the entire logic to use websockets instead of constantly making calls to the backend. This alleviated stress from the server and allowed for instant updates for everyone. I also completely changed the way that users are displayed on the table. The cards are bigger, and the user and their cards are put on a rectangle, so it's easier to associate which cards belong to whom. I also improved the visuals of the table view by improving the table visuals and bringing the action buttons to the side so the user doesn't have to scroll down anymore. I also started tracking more game events like hole cards along with community cards. This also helped me restructure the prompt we send to GPT, so now we get a better analysis response and can ask a wider range of questions. 
