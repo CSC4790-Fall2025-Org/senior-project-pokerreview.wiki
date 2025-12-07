@@ -58,3 +58,4 @@ jdob: ✅
 _Thanksgiving Break no status needed_
 
 # 12/05
+I am biased because I love poker and have had this idea to review my hands for a while, so I thoroughly enjoyed the project. The game logic got tough at points and there were more edge cases that we had not thought about, but it turned out nicely. I think we planned it quite well, and surprisingly were able to achieve the goals we had set back in August. I would like to continue working on the project and hopefully scale it so we can get actual users.
