@@ -58,3 +58,4 @@ jdob: ✅
 _Thanksgiving Break no status needed_
 
 # 12/05
+Working on this project this semester was a great experience. I'd played poker a little bit before this year, so I liked the idea, and I think our end product was great. I enjoyed getting more experience and improving my skills using AWS, PostgreSQL, and React. I'm glad I got to use AWS for the first time when deploying our application. It was very challenging at the beginning when using it for the first time, but I think it's cool we got it up and running with a free domain. Overall, I definitely learned a lot and it would be fun to work on it more.
