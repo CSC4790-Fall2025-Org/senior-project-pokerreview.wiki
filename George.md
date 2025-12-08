@@ -59,3 +59,5 @@ _Thanksgiving Break no status needed_
 
 # 12/05
 I am biased because I love poker and have had this idea to review my hands for a while, so I thoroughly enjoyed the project. The game logic got tough at points and there were more edge cases that we had not thought about, but it turned out nicely. I think we planned it quite well, and surprisingly were able to achieve the goals we had set back in August. I would like to continue working on the project and hopefully scale it so we can get actual users.
+
+jdob: ✅ I love watching people talk about things they love. I'm not into poker, but I couldn't help but get caught up in how much you knew about it. Jokes aside, I totally understand your self-critical sprint reviews; I'm very much the same way. Keep that sort of self-reflection... just know when to fake the excitement that everything went right :)
